@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "market-research",
+  "owner": {
+    "name": "Dream Ondal"
+  },
+  "plugins": [
+    {
+      "name": "market-research",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

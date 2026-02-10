@@ -1,0 +1,10 @@
+{
+  "name": "market-research",
+  "version": "1.0.0",
+  "description": "시장 트렌드, 경쟁사, 타겟 고객 종합 조사·분석 → 시장조사 보고서 자동 생성 DMAP 플러그인",
+  "author": {
+    "name": "Dream Ondal"
+  },
+  "license": "MIT",
+  "keywords": ["market-research", "dmap", "plugin", "multi-agent", "business", "analysis", "swot"]
+}

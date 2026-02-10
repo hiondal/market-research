@@ -1,0 +1,6 @@
+# 에이전트가 필요로 하는 도구 선언
+tools:
+  - name: file_read
+    description: "파일 내용 읽기"
+    input: { 파일경로 }
+    output: { 파일내용 }

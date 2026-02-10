@@ -1,0 +1,9 @@
+# ─────────────────────────────────────────────
+# MCP 서버 — 외부 도구 제공
+# ─────────────────────────────────────────────
+mcp_servers:
+  - name: brave-search
+    description: "Brave Search API 기반 웹 검색. 시장 트렌드, 경쟁사, 고객 정보 수집에 활용"
+    config: mcp/brave-search.json
+    scope: user
+    required: true

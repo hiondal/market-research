@@ -1,0 +1,34 @@
+# ─────────────────────────────────────────────
+# 티어 → LLM 모델 매핑
+# ─────────────────────────────────────────────
+tier_mapping:
+  default:
+    HEAVY:
+      model: "claude-opus-4-6"
+    HIGH:
+      model: "claude-opus-4-6"
+    MEDIUM:
+      model: "claude-sonnet-4-5"
+    LOW:
+      model: "claude-haiku-4-5"
+
+# ─────────────────────────────────────────────
+# 추상 도구명 → 실제 도구 매핑
+#   builtin 도구(Read, Write, Bash 등)는 런타임 내장이므로 생략
+# ─────────────────────────────────────────────
+tool_mapping:
+  web_search:
+    - type: mcp
+      server: "brave-search"
+      tools: ["brave_web_search"]
+
+# ─────────────────────────────────────────────
+# 액션 카테고리 → 실제 도구 매핑
+# ─────────────────────────────────────────────
+action_mapping:
+  file_write: ["Write", "Edit"]
+  file_delete: ["Bash"]
+  code_execute: ["Bash"]
+  network_access: ["WebFetch", "WebSearch"]
+  user_interact: ["AskUserQuestion"]
+  agent_delegate: ["Task"]

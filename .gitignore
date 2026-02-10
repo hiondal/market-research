@@ -1,0 +1,16 @@
+# DMAP secrets (tokens, credentials)
+.dmap/secrets/
+
+# OMC session/state files
+.omc/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.local
